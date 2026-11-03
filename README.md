@@ -38,6 +38,9 @@ requests without code in the [API playground](https://palladiumlabs.online/playg
 
 These notebooks are copied here from the platform's own repository, where they're run against
 the API every week; changes made here are overwritten.
+The [`executed` branch](https://github.com/FrancisChanda/palladium-cookbooks/tree/executed) has
+them as they last ran, outputs and charts included; [palladiumlabs.online/cookbooks](https://palladiumlabs.online/cookbooks)
+shows them that way.
 
 ## Licence
 
