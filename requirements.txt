@@ -1,0 +1,5 @@
+# What the cookbooks import (Colab has them all). Locally: pip install jupyterlab -r requirements.txt
+pandas>=2.2
+numpy
+matplotlib
+requests
