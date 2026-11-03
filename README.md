@@ -38,3 +38,8 @@ requests without code in the [API playground](https://palladiumlabs.online/playg
 
 These notebooks are copied here from the platform's own repository, where they're run against
 the API every week; changes made here are overwritten.
+
+## Licence
+
+The notebooks are under the [MIT licence](LICENSE). The data they fetch is the API's, under
+the platform's [Terms of Use](https://palladiumlabs.online/terms) and each source's own terms.
